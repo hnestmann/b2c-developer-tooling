@@ -1,5 +1,12 @@
 # @salesforce/b2c-cli
 
+## 1.8.2
+
+### Patch Changes
+
+- Updated dependencies [[`51aed02`](https://github.com/SalesforceCommerceCloud/b2c-developer-tooling/commit/51aed020426f1ce3869b3d260d9af796db8a19e7)]:
+  - @salesforce/b2c-tooling-sdk@1.8.1
+
 ## 1.8.1
 
 ### Patch Changes
